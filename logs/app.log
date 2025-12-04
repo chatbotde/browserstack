@@ -1,0 +1,37 @@
+[2025-12-04 04:38:36.982] [CRITICAL] [app       ] Payment processed: $115
+[2025-12-04 04:38:37.992] [WARNING ] [worker    ] Cache hit ratio: 735%
+[2025-12-04 04:38:38.996] [WARNING ] [worker    ] File uploaded: document_871.pdf
+[2025-12-04 04:38:40.004] [WARNING ] [worker    ] Memory usage: 325MB
+[2025-12-04 04:38:41.005] [INFO    ] [auth      ] Session created for user_931
+[2025-12-04 04:38:42.014] [WARNING ] [worker    ] Background job completed
+[2025-12-04 04:38:43.022] [INFO    ] [cache     ] Session created for user_41
+[2025-12-04 04:38:44.034] [INFO    ] [auth      ] API request processed in 762ms
+[2025-12-04 04:38:45.042] [ERROR   ] [database  ] File uploaded: document_947.pdf
+[2025-12-04 04:42:22.019] [DEBUG   ] [database  ] Webhook received
+[2025-12-04 04:42:23.020] [CRITICAL] [worker    ] Configuration reloaded
+[2025-12-04 04:42:24.031] [ERROR   ] [app       ] Session created for user_185
+[2025-12-04 04:42:25.033] [INFO    ] [cache     ] Configuration reloaded
+[2025-12-04 04:42:26.037] [ERROR   ] [database  ] Query executed in 415ms
+[2025-12-04 04:42:27.046] [ERROR   ] [database  ] Request from IP: 192.168.1.378
+[2025-12-04 04:42:28.056] [CRITICAL] [worker    ] Memory usage: 493MB
+[2025-12-04 04:42:29.061] [WARNING ] [app       ] Database connection established
+[2025-12-04 04:42:30.067] [WARNING ] [auth      ] Webhook received
+[2025-12-04 04:42:31.077] [ERROR   ] [api       ] Request from IP: 192.168.1.143
+[2025-12-04 04:42:32.082] [DEBUG   ] [worker    ] Scheduled task started
+[2025-12-04 04:42:33.092] [INFO    ] [api       ] Payment processed: $36
+[2025-12-04 04:42:34.094] [DEBUG   ] [api       ] Connection pool size: 421
+[2025-12-04 04:42:35.101] [INFO    ] [auth      ] Active connections: 273
+[2025-12-04 04:42:36.107] [WARNING ] [database  ] File uploaded: document_412.pdf
+[2025-12-04 04:42:37.109] [ERROR   ] [worker    ] Active connections: 735
+[2025-12-04 04:42:38.111] [CRITICAL] [worker    ] Session created for user_571
+[2025-12-04 04:42:39.118] [CRITICAL] [database  ] Rate limit exceeded for IP: 10.0.0.519
+[2025-12-04 04:42:40.130] [INFO    ] [auth      ] Email sent to user_559
+[2025-12-04 04:42:41.131] [WARNING ] [auth      ] Error processing request
+[2025-12-04 04:42:42.140] [INFO    ] [database  ] Query executed in 68ms
+[2025-12-04 04:42:43.141] [WARNING ] [api       ] Configuration reloaded
+[2025-12-04 04:42:44.144] [ERROR   ] [worker    ] Session created for user_744
+[2025-12-04 04:42:45.147] [ERROR   ] [api       ] Payment processed: $875
+[2025-12-04 04:42:46.159] [DEBUG   ] [database  ] File uploaded: document_445.pdf
+[2025-12-04 04:42:47.162] [CRITICAL] [auth      ] Connection pool size: 456
+[2025-12-04 04:42:48.168] [INFO    ] [auth      ] Memory usage: 342MB
+[2025-12-04 04:42:49.179] [CRITICAL] [cache     ] User logged in successfully

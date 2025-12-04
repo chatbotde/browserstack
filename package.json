@@ -1,0 +1,19 @@
+{
+  "name": "log-watcher",
+  "version": "1.0.0",
+  "description": "Real-time log watching solution with web-based client",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate-logs": "node utils/log-generator.js"
+  },
+  "keywords": [
+    "log",
+    "tail",
+    "watcher",
+    "real-time",
+    "sse"
+  ],
+  "author": "",
+  "license": "MIT"
+}

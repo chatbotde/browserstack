@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Watcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Log Watcher</h1>
+            <div class="status">
+                <span id="connection-status" class="status-indicator disconnected"></span>
+                <span id="status-text">Connecting...</span>
+            </div>
+        </header>
+
+        <main>
+            <div class="log-container">
+                <div id="log-content" class="log-content"></div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="controls">
+                <label>
+                    <input type="checkbox" id="auto-scroll" checked>
+                    Auto-scroll
+                </label>
+                <button id="clear-btn" class="btn">Clear Display</button>
+            </div>
+            <div class="info">
+                <span id="line-count">Lines: 0</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
